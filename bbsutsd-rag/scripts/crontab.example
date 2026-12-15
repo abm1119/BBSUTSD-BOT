@@ -1,0 +1,7 @@
+# BBSUTSD RAG daily jobs.
+# Replace /path/to/bbsutsd-rag with the deployment directory, then install with:
+#   crontab scripts/crontab.example
+# 03:00 — re-scrape bbsutsd.edu.pk + PDFs (preserves the verified FAQ collection)
+0 3 * * * cd /path/to/bbsutsd-rag && python -m app.rag.ingest >> data/ingest.log 2>&1
+# 04:00 — WAL-safe SQLite backup via scripts/backup_db.sh
+0 4 * * * cd /path/to/bbsutsd-rag && bash scripts/backup_db.sh >> data/backups/backup.log 2>&1

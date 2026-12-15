@@ -1,0 +1,139 @@
+{
+  "items": [
+    {
+      "question": "Where is BBS-UTECH, and how can I contact it?",
+      "answer": "BBS-UTECH is in Khairpur Mirs, 66020, Sindh, Pakistan. Call +92-243-9280168 or email info@bbsutsd.edu.pk. The university is open Monday to Friday, from 08:30 am to 03:30 pm.",
+      "department": "general",
+      "source": "https://bbsutsd.edu.pk/",
+      "supporting_quote": "The Benazir Bhutto Shaheed University of Technology and Skill Development Khairpur Mirs, 66020, Sindh, Pakistan. +92-243-9280168 info@bbsutsd.edu.pk Mon - Friday : 08:30 am - 03:30 pm.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "How did BBS-UTECH develop over time?",
+      "answer": "BBS-UTECH began as Sir Ali Murad Technical Institute. In 1962, the Government of West Pakistan made it a polytechnic. In 1974, it became Government College of Technology, Khairpur. The college then offered B.Tech degree programs.",
+      "department": "general",
+      "source": "https://bbsutsd.edu.pk/history/",
+      "supporting_quote": "This was a Technical Institute named “Sir Ali Murad Technical Institute” which was subsequently, upgraded to the level of a Polytechnic by the Government of West Pakistan in the year 1962. Then it was further upgraded to the “Government College of Technology, Khairpur” in the year 1974 to offer the B. Tech degree Programs in different Technologies.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "Who is the Vice-Chancellor, and which four-year degree programs does the university offer?",
+      "answer": "The Vice-Chancellor is Prof. Dr. Rasool Bux Mahar. The university says its four-year undergraduate programs are accredited by the National Technology Council (NTC), Islamabad. These programs are Civil Technology, Electrical Technology, Electronics Technology, and Mechanical Technology.",
+      "department": "general",
+      "source": "https://bbsutsd.edu.pk/vice-chancellor-message/",
+      "supporting_quote": "It is with great honor that I serve as an educational leader and the Vice-Chancellor of the first technical university in Sindh, the Benazir Bhutto Shaheed University of Technology and Skill Development, Khairpur Mirs. Accredited by the National Technology Council, Islamabad, we offer four-year undergraduate degree programs in Civil Technology, Electrical Technology, Electronics Technology, and Mechanical Technology.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "What does the Civil Engineering Technology department offer, and which organizations does it work with?",
+      "answer": "The Civil Engineering Technology department offers the BSc Civil Engineering Technology program. It has professional links with PHED, WAPDA, NESPAK, NHA, the C&W Department, the Works & Service Department, and the Irrigation Department.",
+      "department": "civil-engineering-technology",
+      "source": "https://bbsutsd.edu.pk/undergraduate-program/cet/",
+      "supporting_quote": "The Department of Civil Engineering Technology (CET) is the leading discipline in terms of student admission, faculty, and infrastructure, currently. CET Department has well-equipped classrooms and labtorties. Department has also professional linkages to PHED, WAPDA, NESPAK, NHA, C&W Department, Works & Service Department, and in Irrigation Department, etc.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "What do students study in Electrical Engineering Technology?",
+      "answer": "Students learn how to generate, transmit, distribute, control, and use electrical energy. Subjects include electrical measurements, circuits, machines, and advanced electronics.",
+      "department": "electrical-engineering-technology",
+      "source": "https://bbsutsd.edu.pk/undergraduate-program/elet/",
+      "supporting_quote": "The field of Electrical Technology is concerned with the Generation, Transmission, Distribution, Control, and Utilization of electrical energy. The subjects are taught related to electrical technology including electrical measurements, electrical circuits, electrical machines, advanced electronics, and other subjects.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "What does the Mechanical Engineering Technology program teach?",
+      "answer": "The BSc Mechanical Engineering Technology program teaches students to use science and engineering to solve real-world problems in mechanical technology. It also develops technical knowledge and practical skills.",
+      "department": "mechanical-engineering-technology",
+      "source": "https://bbsutsd.edu.pk/undergraduate-program/met/",
+      "supporting_quote": "BSc Mechanical Engineering Technology program is the practical application of science and engineering in the field of Mechanical Technology to solve the broadly-defined real world problems. A professional graduate of mechanical engineering technologist's job responsibilities is to acquire technical knowledge with hands-on practical Skills.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "What is the aim of the Electronics Engineering Technology program?",
+      "answer": "The program aims to train skilled technologists and responsible professionals. They should be able to meet current and future challenges in technology.",
+      "department": "electronics-engineering-technology",
+      "source": "https://bbsutsd.edu.pk/undergraduate-program/eset/",
+      "supporting_quote": "To develop competent technologists and responsible professionals in Electronics Engineering Technology to face the current and future challenges of technological development.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "What do students learn in Robotics and Artificial Intelligence?",
+      "answer": "This four-year program combines Electronics Engineering Technology with robotics and artificial intelligence. It teaches students about the hardware and software used in intelligent systems, robotics, and automation.",
+      "department": "robotics-and-artificial-intelligence",
+      "source": "https://bbsutsd.edu.pk/undergraduate-program/robotics-ai/",
+      "supporting_quote": "Specialized 4-year undergraduate program that integrates Electronics Engineering Technology principles with the latest advancements in robotics and artificial intelligence technologies. The program is designed to provide students with a deep understanding of both the hardware and software aspects of intelligent systems, robotics, and automation.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "What does the source say about the BS Computer Science program?",
+      "answer": "The source says the BS Computer Science curriculum follows guidelines from the Higher Education Commission (HEC) and the National Technology Council (NTC). It also names Big Data, the Internet of Things (IoT), and virtualization as current technology areas.",
+      "department": "computer-science",
+      "source": "https://bbsutsd.edu.pk/undergraduate-program/cs/",
+      "supporting_quote": "Today's technological advancements require technology professionals, who can help companies to administer cutting edges technologies like Big Data, the Internet of things (IoT), and virtualization needs. the faculty exerts continuous efforts for the development of its learning, teaching, research, and curriculum resources aligned with Higher Education Commission (HEC) and National Technology Council (NTC) guidelines.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "What will I learn in the four-year BS Artificial Intelligence program?",
+      "answer": "This four-year program teaches students to design, build, and improve software with artificial intelligence. Students learn to use data, vision, language, and logic to create smart applications.",
+      "department": "artificial-intelligence",
+      "source": "https://bbsutsd.edu.pk/undergraduate-program/ai/",
+      "supporting_quote": "This is a four-year program that teaches you how to design, develop, and improve software solutions that use the latest AI techniques. You will learn how to use data, vision, language, and logic to create smart applications that can help people and society.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "When did the BS Physics program start, and how long is it?",
+      "answer": "The BS Physics program started with the 2024 batch. It takes four years, or eight semesters. It gives students a foundation in physics.",
+      "department": "physics",
+      "source": "https://bbsutsd.edu.pk/undergraduate-program/physics/",
+      "supporting_quote": "The Department of Basic Sciences and Related Studies at BBSUTSD is proud to introduce the Bachelor of Science (BS) program in Physics, starting from the 2024 batch. This four year (8 semesters) undergraduate program equips students with a solid foundation in fundamental physics principles.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "What skills and subjects does the BS English program focus on?",
+      "answer": "The BS English program aims to build strong speaking and writing skills. It also develops students' knowledge of literature and linguistics.",
+      "department": "english",
+      "source": "https://bbsutsd.edu.pk/undergraduate-program/english/",
+      "supporting_quote": "We the Benazir Bhutto Shaheed University of Skills and Development are very committed and curious to impart quality education with possessing strong verbal and written communication. We aim to upgrade our students in the domain of literature and linguistics.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "Where can I apply for the 2026-27 session, and what happened to the Bachelor's Entry Test?",
+      "answer": "Apply for the 2026-27 session at https://admissions.bbsutsd.edu.pk/. A university announcement says the Bachelor's Entry Test planned for October 6, 2026, was postponed.",
+      "department": "admissions",
+      "source": "https://bbsutsd.edu.pk/admissions-announcements/",
+      "supporting_quote": "Admissions For Session 2026–27 Are Now Open In BS/BETECH And MS Programs. Apply Now. BBS-UTECH Bachelor's Entry Test scheduled for 6th October 2026 has been postponed.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "Which policies and notices are listed on the university noticeboard?",
+      "answer": "The noticeboard lists the Sexual Harassment Policy (June 10, 2025), University Quality Policy (May 13, 2024), and Environment, Health and Safety (EHS) Policy (June 1, 2023). It also lists a notice about the Focal Person for the Right to Information Act (September 4, 2026).",
+      "department": "general",
+      "source": "https://bbsutsd.edu.pk/noticeboard/",
+      "supporting_quote": "Sexual Harassment Policy University Quality Policy Environment, Health And Safety (EHS) Policy Focal Person Right To Information Act.",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    },
+    {
+      "question": "Which organizations has BBS-UTECH signed MoUs with?",
+      "answer": "BBS-UTECH has signed MoUs with Yunnan Communications, Vocational and Technical College (YCVTC) in China; MNS-UET Multan; Pakistan Machine Tool Factory (PMTF) in Karachi; and Suntang Technology (Pvt) Limited at Khairpur Special Economic Zone (KSEZ). The source dates the PMTF MoU to August 31, 2023.",
+      "department": "general",
+      "source": "https://bbsutsd.edu.pk/news-events/",
+      "supporting_quote": "The Memorandum of Understanding (MoU) inked by Prof. Dr. Rasool Bux Mahar Vice Chancellor BBS-UTECH Khairpur, Mirs & Prof. Zhao YiJin Vice President YCVTC, China. MOU was signed between Vice Chanceller of BBS-UTECH and Vice Chanceller Mohammad Nawaz Sharif University of Engineering and Technology Multan. The BBSUTSD, Khairpur Mirs joins hands with Pakistan Machine Tool Factory (PMTF), Karachi through a memorandum of understanding (MoU) on August 31, 2023. signing of a Memorandum of Understanding (MoU) among The Benazir Bhutto Shaheed University of Technology and Skill Development, BBS-UTECH Khairpur Mirs and Suntang Technology (Pvt) Limited, Khairpur Special Economic Zone (KSEZ)",
+      "verified_on": "2026-12-12",
+      "review_status": "pending"
+    }
+  ]
+}

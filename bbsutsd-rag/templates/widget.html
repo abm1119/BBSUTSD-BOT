@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="h-screen flex flex-col bg-white">
+  <div class="bg-emerald-900 text-white px-4 py-3 text-sm font-semibold">BBSUTSD Assistant</div>
+  <div id="chat-box" class="flex-1 p-3 overflow-y-auto space-y-3 text-sm">
+    <div class="bg-emerald-50 border border-emerald-200 p-2.5 rounded-lg text-xs">
+      Ask anything about BBSUTSD departments, admissions, or office timings.
+    </div>
+  </div>
+  <form id="chat-form" hx-post="/ui/chat" hx-target="#chat-box" hx-swap="beforeend"
+        hx-on::after-request="this.reset(); const b = document.getElementById('chat-box'); b.scrollTop = b.scrollHeight;"
+        class="border-t p-2 flex gap-2">
+    <input name="query" type="text" required minlength="2" maxlength="500" placeholder="Ask a question..."
+           class="flex-1 border rounded px-2.5 py-1.5 text-xs" />
+    <button type="submit" class="bg-emerald-800 text-white px-3 py-1.5 rounded text-xs">Send</button>
+  </form>
+</div>
+{% endblock %}

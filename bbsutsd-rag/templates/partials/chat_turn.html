@@ -1,0 +1,21 @@
+<div class="space-y-2">
+  <div class="flex justify-end">
+    <div class="bg-emerald-800 text-white px-4 py-2 rounded-2xl rounded-tr-none max-w-[80%] text-sm">
+      {{ query }}
+    </div>
+  </div>
+  <div class="flex justify-start">
+    <div class="bg-slate-100 border border-slate-200 px-4 py-3 rounded-2xl rounded-tl-none max-w-[85%] text-sm space-y-2">
+      <div class="whitespace-pre-line">{{ res.answer }}</div>
+      <div class="flex items-center justify-between pt-2 border-t border-slate-200 text-[11px] text-slate-500">
+        <span>Route: <b>{{ res.route }}</b> • Model: <b>{{ res.model }}</b> • {{ res.latency_ms }}ms</span>
+        <div id="fb-{{ log_id }}" class="flex gap-1.5">
+          <button hx-post="/ui/feedback/{{ log_id }}" hx-vals='{"rating": 1}' hx-target="#fb-{{ log_id }}" hx-swap="outerHTML"
+                  class="hover:bg-emerald-100 px-2 py-0.5 rounded border border-slate-300">👍</button>
+          <button hx-post="/ui/feedback/{{ log_id }}" hx-vals='{"rating": -1}' hx-target="#fb-{{ log_id }}" hx-swap="outerHTML"
+                  class="hover:bg-rose-100 px-2 py-0.5 rounded border border-slate-300">👎</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

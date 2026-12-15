@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="max-w-3xl mx-auto h-screen flex flex-col p-4">
+  <header class="bg-emerald-900 text-white p-4 rounded-t-xl flex justify-between items-center shadow">
+    <div>
+      <h1 class="font-bold text-lg">BBSUTSD Student Assistant</h1>
+      <p class="text-xs text-emerald-200">Khairpur Mirs • Departments, Admissions & Campus Info</p>
+    </div>
+    <a href="/admin" class="text-xs bg-emerald-800 hover:bg-emerald-700 px-3 py-1.5 rounded">Admin HITL</a>
+  </header>
+
+  <div id="chat-box" class="flex-1 bg-white border-x border-slate-200 p-4 overflow-y-auto space-y-4">
+    <div class="bg-emerald-50 border border-emerald-200 p-3 rounded-lg text-sm">
+      Assalam-o-Alaikum! Ask about any BBSUTSD department (CS, AI, Robotics, Civil, Electrical, Mechanical, Electronics, English, Physics, BSRS), Admissions, or Campus Timings.
+    </div>
+    <div class="flex flex-wrap gap-2">
+      {% for chip in ["Where is BBSUTSD located?", "Which academic departments are offered at BBSUTSD?", "Admissions contact & portal", "Office hours"] %}
+      <button type="button"
+              onclick="document.getElementById('query-input').value='{{ chip }}'; htmx.trigger('#chat-form', 'submit');"
+              class="text-xs bg-slate-100 hover:bg-emerald-100 border border-slate-300 px-3 py-1.5 rounded-full">
+        {{ chip }}
+      </button>
+      {% endfor %}
+    </div>
+  </div>
+
+  <form id="chat-form"
+        hx-post="/ui/chat"
+        hx-target="#chat-box"
+        hx-swap="beforeend"
+        hx-indicator="#spinner"
+        hx-on::after-request="this.reset(); const b = document.getElementById('chat-box'); b.scrollTop = b.scrollHeight;"
+        class="bg-white border border-slate-200 rounded-b-xl p-3 flex gap-2 shadow">
+    <input id="query-input" name="query" type="text" required minlength="2" maxlength="500"
+           placeholder="Ask about BBSUTSD departments, admissions, timings..."
+           class="flex-1 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+    <button type="submit" class="bg-emerald-800 hover:bg-emerald-700 text-white px-5 py-2 rounded-lg text-sm font-medium">
+      Send
+    </button>
+  </form>
+  <div id="spinner" class="htmx-indicator text-xs text-slate-500 mt-1">Searching university records...</div>
+</div>
+{% endblock %}

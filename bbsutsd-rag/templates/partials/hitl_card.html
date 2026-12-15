@@ -1,0 +1,27 @@
+<div id="hitl-{{ item.id }}" class="bg-white p-4 rounded-xl border space-y-3">
+  <div class="flex justify-between text-xs">
+    <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-medium uppercase">{{ item.reason }}</span>
+    <span class="text-slate-400">Detected Intent: {{ item.department }}</span>
+  </div>
+  <div class="font-medium text-slate-900">Student Query: "{{ item.query }}"</div>
+  <div class="text-xs text-slate-500">Bot Reply: {{ item.bot_answer }}</div>
+
+  <form hx-post="/admin/hitl/{{ item.id }}/approve" hx-target="#hitl-{{ item.id }}" hx-swap="outerHTML" class="space-y-2">
+    <textarea name="answer" required rows="3" placeholder="Write official verified BBSUTSD answer..."
+              class="w-full border rounded-lg p-2 text-sm"></textarea>
+    <div class="flex gap-2">
+      <select name="department" class="border rounded px-2 py-1 text-sm">
+        {% for d in ["general", "admissions", "departments", "campus_services"] %}
+        <option value="{{ d }}" {% if d == item.department %}selected{% endif %}>{{ d }}</option>
+        {% endfor %}
+      </select>
+      <button type="submit" class="bg-emerald-700 hover:bg-emerald-600 text-white px-4 py-1.5 rounded text-sm">
+        Approve & Evolve Tier-1 FAQ
+      </button>
+      <button type="button" hx-post="/admin/hitl/{{ item.id }}/reject" hx-target="#hitl-{{ item.id }}" hx-swap="outerHTML"
+              class="bg-slate-200 hover:bg-slate-300 text-slate-700 px-3 py-1.5 rounded text-sm">
+        Dismiss
+      </button>
+    </div>
+  </form>
+</div>
